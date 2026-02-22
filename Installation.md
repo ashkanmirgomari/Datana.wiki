@@ -14,7 +14,7 @@
 ## 📥 One-Line Installation
 
 > ```bash
-> git clone https://github.com/yourusername/datana.git && cd datana && python -m venv venv && source venv/bin/activate && pip install -r requirements.txt && python datana.py
+> git clone https://github.com/ashkanmirgomari/datana.git && cd datana && python -m venv venv && source venv/bin/activate && pip install -r requirements.txt && python datana.py
 > ```
 
 ---
@@ -23,7 +23,7 @@
 
 > **For Windows:**
 > ```bash
-> git clone https://github.com/yourusername/datana.git
+> git clone https://github.com/ashkanmirgomari/datana.git
 > cd datana
 > python -m venv venv
 > venv\Scripts\activate
@@ -33,7 +33,7 @@
 
 > **For Linux/macOS:**
 > ```bash
-> git clone https://github.com/yourusername/datana.git
+> git clone https://github.com/ashkanmirgomari/datana.git
 > cd datana
 > python3 -m venv venv
 > source venv/bin/activate
